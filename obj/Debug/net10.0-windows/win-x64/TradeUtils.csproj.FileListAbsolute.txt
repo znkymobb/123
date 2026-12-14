@@ -1,0 +1,16 @@
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Temp\TradeUtils\sound\pulse.wav
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Temp\TradeUtils\sound\pulserare.wav
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Temp\TradeUtils\Images\pick.png
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Temp\TradeUtils\TradeUtils.deps.json
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Temp\TradeUtils\TradeUtils.runtimeconfig.json
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Temp\TradeUtils\TradeUtils.dll
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.csproj.AssemblyReference.cache
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.AssemblyInfoInputs.cache
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.AssemblyInfo.cs
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.csproj.CoreCompileInputs.cache
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.csproj.Up2Date
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.dll
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\refint\TradeUtils.dll
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\TradeUtils.genruntimeconfig.cache
+C:\Users\Fabian\Desktop\Path of Exile\PoE1\ExileApi-Compiled-3.25-before-event\Plugins\Source\TradeUtils\obj\Debug\net10.0-windows\win-x64\ref\TradeUtils.dll
